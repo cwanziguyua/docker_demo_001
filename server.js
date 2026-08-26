@@ -7,5 +7,6 @@ app.get('/', (req, res) => {
 });
 
 app.listen(PORT, () => {
+    console.log(`Hello world. This is the first application.`);
     console.log(`Application running on port ${PORT}`);
 });
