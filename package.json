@@ -3,6 +3,23 @@
   "version": "1.0.0",
   "main": "server.js",
   "dependencies": {
-    "express": "^4.19.2"
-  }
+    "express": "^4.22.2"
+  },
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cwanziguyua/docker_demo_001.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cwanziguyua/docker_demo_001/issues"
+  },
+  "homepage": "https://github.com/cwanziguyua/docker_demo_001#readme"
 }
